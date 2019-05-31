@@ -1,5 +1,7 @@
 ## お知らせ
 
+ * 05/31: 2019/06から11までのCoderDojo(旧:プログラミング道場)の申し込みの受付を開始しました。
+ * 05/31: プログラミング道場は「CoderDojo(コーダー道場)」に名前を変更します。
  * 05/06: 2019/05の道場の申し込みの受付を開始しました。
  * 04/11: 2019年度の受講会員の申し込み( https://forms.gle/yUTXadtGoAABhRX7A )の受付を開始しました。はじめての方だけでなく、昨年度、受講会員だった方も登録が必要です。お手数ですがよろしくお願いします。
  * 04/11: 2019/０4の道場の申し込みの受付を開始しました。
@@ -11,29 +13,41 @@
 
 午前は10:00-12:00(9:45開場)、午後は14:00-16:00(13:45開場)。会場はJR松江駅前の[オープンソースラボ（テルサ別館２階）](http://www1.city.matsue.shimane.jp/jigyousha/sangyou/ruby/open_gaiyou.html)。
 
- * [2019年05月11日(土) 午前・午後](https://forms.gle/CxPSNjNPsqi2AxRZ6)
+ * [2019年06月02日(日) 午前・午後](https://forms.gle/BEyD1GEPSiUYUwwL9)
+ * [2019年06月22日(土) 午前・午後](https://forms.gle/6KrkaYmbezBvuRsm7)
+ * [2019年07月13日(土) 午前・午後](https://forms.gle/PFbLT7mNH6nxajby7)
+ * [2019年07月21日(日) 午後](https://forms.gle/q93mABVQe7KUAtXh6)
+ * [2019年08月10日(土) 午前・午後](https://forms.gle/sVy2imP6n5irQhHU6)
+ * [2019年09月7日(土) 午前・午後](https://forms.gle/BcahncyBMvvUtnWs6)
+ * [2019年09月15日(日) 午前・午後](https://forms.gle/y4UxVxWRTS5L3JZcA)
+ * [2019年10月12日(土) 午前・午後](https://forms.gle/za8s9PacbtV5c5P97)
+ * [2019年10月20日(日) 午前・午後](https://forms.gle/C75ngH5JaMR8s2LG6)
+ * [2019年11月9日(土) 午前・午後](https://forms.gle/oaBENsS1UM7XRM688)
+ * [2019年11月17日(日) 午前・午後](https://forms.gle/MLcc2xHRiNVPDLY28)
 
 今後の開催予定や配布資料の電子データは、無料の受講会員の方にメールにて伝えております。ぜひ、お申込みください。
 
  * 2019年度の受講会員の申し込み: https://forms.gle/yUTXadtGoAABhRX7A
 
-## プログラミング道場：ProgShouDojoってどんなもの？
+## CoderDojo(旧:プログラミング道場)ってどんなもの？
 
-プログラミング道場：ProgShouDojoは、 **子供（17歳以下、特に小学校3年生から中学校2年生まで）（※1）** のための **無料のプログラミング教室** です。毎月２回、JR松江駅前の[オープンソースラボ（テルサ別館２階）](http://www1.city.matsue.shimane.jp/jigyousha/sangyou/ruby/open_gaiyou.html)で行っています。
+CoderDojo(旧:プログラミング道場)は、 **子供（17歳以下、特に小学校3年生から中学校2年生まで）（※1）** のための **無料のプログラミング教室** です( https://coderdojo.jp/ )。 世界中で開催されています。
+
+NPO法人プログラミング少年団も、毎月２回、JR松江駅前の[オープンソースラボ（テルサ別館２階）](http://www1.city.matsue.shimane.jp/jigyousha/sangyou/ruby/open_gaiyou.html)で行っています。
 
  * 各種プログラミング体験(例: 一日Rubyプログラミング体験)
  * 中学校の技術家庭科の授業
  * [松江市主催の中学生Ruby教室・Ruby.Jr](http://www1.city.matsue.shimane.jp/sangyoushinkou/ruby/rubycity/rubyjr/rubyjr.html)
 
-でRuby(スモウルビー)を学んだみなさんが、もっとプログラミングを学ぶための教室です。（※2）
+で、プログラミングを学んだみなさんが、もっともっとプログラミングを学ぶための教室です。（※2）
 
 ※1：高校2年生（17歳）まで参加できます
 
-※2:上記以外のイベントや授業でRuby等のプログラミングを体験した方であれば参加できます。
+※2:初心者の方も歓迎します。
  
 ## どんなことをするの？
 
-プログラミング道場：ProgShouDojoでは、参加するみなさんのやりたいこと、例えば、
+CoderDojo(旧:プログラミング道場)では、参加するみなさんのやりたいこと、例えば、
 
  * スモウルビーを自分のコンピュータに入れたい
  * ゲームを作りたい
@@ -56,7 +70,7 @@ https://goo.gl/maps/qAAAvPSeRGv
 
 ## 寄付のお願い
 
-プログラミング道場は、参加費や教材費を参加者からはいただかない、無料のプログラミング教室として運営しています。
+CoderDojo(旧:プログラミング道場)は、参加費や教材費を参加者からはいただかない、無料のプログラミング教室として運営しています。
 
 しかしながら、毎回、
 
@@ -79,6 +93,6 @@ https://goo.gl/maps/qAAAvPSeRGv
 
 ## 2019年度の当日の受付
 
-こちらは道場の当日に使います。申し込みはこのページの上部にある「2019年度の申し込み」からお願いします。
+こちらはCoderDojoの当日に使います。申し込みはこのページの上部にある [2019年度の申し込み](#2019年度の申し込み) からお願いします。
 
  * [2019年05月11日(土) 午前・午後](https://forms.gle/uYMkaskuc1yrv4XHA)
