@@ -4,6 +4,11 @@
 
 - https://forms.gle/4kqnNbfNcqwbo9L57
 
+## 教材
+
+- [Scratch](https://scratch.mit.edu)
+- [スモウルビー](https://smalruby.app)
+
 ## 参加申し込み
 
 - https://forms.gle/TMyDYd8KUQx6QvyR7
