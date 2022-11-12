@@ -2,9 +2,14 @@
 
 ## 当日の受付
 
-
+- https://forms.gle/4kqnNbfNcqwbo9L57
 
 ## 参加申し込み
 
+- https://forms.gle/TMyDYd8KUQx6QvyR7
+
 ## 実績報告
+
+- 2022年度: https://forms.gle/ioAqH18MpRXybZiJ9
+- 2021年度: https://forms.gle/g674sZfkQ9QbJeDe6
 
