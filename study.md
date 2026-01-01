@@ -30,7 +30,7 @@
 
 ## 📚 CoderDojo - 教材・学習コンテンツ
 
-[![CoderDojo Kata](https://github.com/smalruby/smalruby.jp/wiki/images/study/coderdojo-kata.png)](https://coderdojo.jp/kata)
+<a href="https://coderdojo.jp/kata"><img src="https://github.com/smalruby/smalruby.jp/wiki/images/study/coderdojo-kata.png" width="75%"  alt="CoderDojo Kata" /></a>
 
 **全国の CoderDojo が制作した教材・学習コンテンツや、腕試しにちょうど良い大会・コンテスト情報などをまとめています。**
 
@@ -42,7 +42,7 @@
 
 ## 💬 開隆堂 やってみよう！プログラミング - チャットアプリを制作しよう
 
-[![開隆堂 プログラミング](https://github.com/smalruby/smalruby.jp/wiki/images/study/kairyudo-programming.png)](https://www.kairyudo.co.jp/contents/02_chu/gijutsu/r7/twowayweb/)
+<a href="https://www.kairyudo.co.jp/contents/02_chu/gijutsu/r7/twowayweb/"><img src="https://github.com/smalruby/smalruby.jp/wiki/images/study/kairyudo-programming.png" width="75%"  alt="開隆堂 プログラミング" /></a>
 
 **チャットアプリを制作しよう。**
 
