@@ -18,7 +18,7 @@
 
 ## 🎮 Yahoo!キッズ プログラミング - ゲームや作品をプログラミングで作ろう！
 
-[![Yahoo!キッズ プログラミング](https://github.com/smalruby/smalruby.jp/wiki/images/study/yahoo-kids-programming.png)](https://kids.yahoo.co.jp/study/integrated/programming/)
+<a href="https://kids.yahoo.co.jp/study/integrated/programming/"><img src="https://github.com/smalruby/smalruby.jp/wiki/images/study/yahoo-kids-programming.png" width="75%"  alt="Yahoo!キッズ プログラミング" /></a>
 
 **ゲームや作品をプログラミングで作ろう！**
 
