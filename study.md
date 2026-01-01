@@ -6,6 +6,8 @@
 
 ## 🚀 Scratch Ideas - スクラッチは初めて？ここから始めましょう！
 
+<a href="https://scratch.mit.edu/ideas"><img src="https://github.com/smalruby/smalruby.jp/wiki/images/study/scratch-ideas.png" width="50%"  alt="Scratch Ideas" /></a>
+
 [![Scratch Ideas](https://github.com/smalruby/smalruby.jp/wiki/images/study/scratch-ideas.png)](https://scratch.mit.edu/ideas)
 
 **スクラッチは初めて？ここから始めましょう！**
